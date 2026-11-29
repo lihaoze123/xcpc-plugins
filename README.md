@@ -17,6 +17,10 @@ Pure Typst typesetting template plugins (`capabilities = ["template"]`, zero JS,
 
 - **`editorial-slides`** — Beamer Warsaw 风格题解演示文稿模板（`plugin:editorial-slides/warsaw`，基于 Touying 0.8 + `pinit` + `mannot` + `CeTZ`，支持分步动画、讲义模式与公式/代码锚点标注）
 
+## Declarative Training Packs
+
+XCPC Workstation `v0.8.0+` (`@xcpc-workstation/plugin-sdk` `v0.3.1+`) also supports pure declarative training pack plugins (`capabilities = ["training_pack"]`, zero JS, no trust prompt required) for custom algorithm skill tree presets/overlays and achievement packs (`xcpc plugin init <dir> --kind training-pack`).
+
 ## Local Build & Packaging
 
 ```bash
