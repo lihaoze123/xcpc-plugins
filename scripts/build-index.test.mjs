@@ -15,9 +15,16 @@ import {
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const repoRoot = path.resolve(__dirname, "..");
 
-test("parseRegistryToml handles comment-only registry.toml gracefully", () => {
+test("parseRegistryToml handles comment-only input gracefully and parses repo registry.toml", () => {
+  assert.deepEqual(parseRegistryToml("# Comment only\n\n# Another comment\n"), []);
   const raw = fs.readFileSync(path.join(repoRoot, "registry.toml"), "utf8");
-  assert.deepEqual(parseRegistryToml(raw), []);
+  const entries = parseRegistryToml(raw);
+  assert.ok(Array.isArray(entries));
+  for (const entry of entries) {
+    assert.ok(entry.id, "registry entry should have id");
+    assert.ok(entry.download_url.startsWith("https://"), "registry entry should use https");
+    assert.match(entry.sha256, /^[0-9a-f]{64}$/i, "registry entry should have 64-hex sha256");
+  }
 });
 
 test("parseRegistryToml parses [[plugin]] entries and preserves # inside strings", () => {

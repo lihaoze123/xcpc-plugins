@@ -365,6 +365,11 @@ async function main() {
   );
 
   fs.mkdirSync(outDir, { recursive: true });
+  for (const existing of fs.readdirSync(outDir)) {
+    if (existing.endsWith(".zip")) {
+      fs.rmSync(path.join(outDir, existing), { force: true });
+    }
+  }
   const viteBin = path.join(repoRoot, "node_modules", ".bin", "vite");
   if (!fs.existsSync(viteBin)) {
     throw new Error(`vite not found at ${viteBin}; run \`npm install\` first`);
@@ -416,6 +421,16 @@ async function main() {
       { encoding: "utf8" },
     );
     const packReport = JSON.parse(packRaw);
+    const actualSha = crypto
+      .createHash("sha256")
+      .update(fs.readFileSync(zipPath))
+      .digest("hex");
+    const reportedSha = String(packReport.sha256 || "").trim().toLowerCase();
+    if (actualSha !== reportedSha) {
+      throw new Error(
+        `Packed zip SHA-256 mismatch for "${meta.id}": xcpc reported ${reportedSha}, disk file has ${actualSha}`,
+      );
+    }
     const hasUi = Boolean(meta.ui_entry);
 
     seenIds.add(meta.id);
@@ -425,7 +440,7 @@ async function main() {
       version: meta.version,
       description: meta.description,
       download_url: `${baseUrl}/${zipName}`,
-      sha256: packReport.sha256,
+      sha256: actualSha,
       capabilities: meta.capabilities,
       has_ui: hasUi,
       official: true,

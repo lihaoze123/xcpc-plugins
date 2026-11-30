@@ -142,6 +142,75 @@
         "credentials": [],
         "workspace_read": false
       }
+    },
+    {
+      "id": "luogu",
+      "name": "洛谷 (Luogu)",
+      "version": "1.0.0",
+      "description": "同步洛谷过题进度、提交记录、近期比赛与题面导入（支持无 Cookie 优雅降级与原生 7 档难度）",
+      "download_url": "https://github.com/lihaoze123/xcpc-plugin-luogu/releases/download/v1.0.0/luogu-1.0.0.zip",
+      "sha256": "ce689cadfd33ca987ceda46506f9d7462e5b99fd4d3989f1587501c9f01c96e5",
+      "capabilities": [
+        "oj_source"
+      ],
+      "has_ui": false,
+      "official": false,
+      "permissions": {
+        "plugin_id": "luogu",
+        "domains": [
+          "www.luogu.com.cn"
+        ],
+        "credentials": [
+          "cookie"
+        ],
+        "workspace_read": false
+      }
+    },
+    {
+      "id": "nowcoder",
+      "name": "牛客竞赛",
+      "version": "1.0.0",
+      "description": "同步牛客竞赛（NowCoder）提交记录、ACM Rating、公开比赛与题面",
+      "download_url": "https://github.com/lihaoze123/xcpc-plugin-nowcoder/releases/download/v1.0.0/nowcoder-1.0.0.zip",
+      "sha256": "2428fbbc0d5fd91a6733f60c7289214f0916c54292d4f1a0d457001b3f1121ea",
+      "capabilities": [
+        "oj_source"
+      ],
+      "has_ui": false,
+      "official": false,
+      "permissions": {
+        "plugin_id": "nowcoder",
+        "domains": [
+          "ac.nowcoder.com"
+        ],
+        "credentials": [
+          "cookie"
+        ],
+        "workspace_read": false
+      }
+    },
+    {
+      "id": "qoj",
+      "name": "QOJ",
+      "version": "1.0.0",
+      "description": "同步 QOJ 提交记录、近期比赛与题面元数据（支持原生 0–10 难度档位与无 Cookie 优雅降级）",
+      "download_url": "https://github.com/lihaoze123/xcpc-plugin-qoj/releases/download/v1.0.0/qoj-1.0.0.zip",
+      "sha256": "b71ac96b73bd7911fa06ff4b141289858887440deb338c97c9f87485b61b683b",
+      "capabilities": [
+        "oj_source"
+      ],
+      "has_ui": false,
+      "official": false,
+      "permissions": {
+        "plugin_id": "qoj",
+        "domains": [
+          "qoj.ac"
+        ],
+        "credentials": [
+          "cookie"
+        ],
+        "workspace_read": false
+      }
     }
   ]
 }

@@ -11,6 +11,16 @@ All official tool plugins are built with `@xcpc-workstation/plugin-sdk` + Vite +
 - **`complexity-mem`** — 复杂度与内存估算（无头表单工具，时间复杂度运算量安全边界与多维数组精确 MiB 估算）
 - **`string-lab`** — 字符串算法调试器（无头表单工具，KMP 前缀函数、Z 函数、Manacher 回文半径、后缀数组 SA / LCP）
 
+## Indexed Standalone Plugins (`registry.toml`)
+
+Third-party / standalone-repository plugins are maintained and released in their own repositories and indexed here via [`registry.toml`](./registry.toml) (locked by Release URL + SHA-256, verified by CI):
+
+- **`luogu`** ([`xcpc-plugin-luogu`](https://github.com/lihaoze123/xcpc-plugin-luogu)) — 洛谷（Luogu）OJ 数据源（过题进度、提交记录、Elo Rating、近期比赛与题面导入，支持网页登录、无 Cookie 优雅降级与原生 7 档难度）
+- **`nowcoder`** ([`xcpc-plugin-nowcoder`](https://github.com/lihaoze123/xcpc-plugin-nowcoder)) — 牛客竞赛（NowCoder）OJ 数据源（提交记录、ACM Rating、公开比赛与题面导入，支持网页登录与 6 档 Rating 色标）
+- **`qoj`** ([`xcpc-plugin-qoj`](https://github.com/lihaoze123/xcpc-plugin-qoj)) — QOJ（`qoj.ac`）OJ 数据源（提交记录、近期比赛与题面元数据，支持网页登录、无 Cookie 优雅降级与原生 0–10 难度档位）
+- **`codesnap`** ([`xcpc-plugin-codesnap`](https://github.com/lihaoze123/xcpc-plugin-codesnap)) — CodeSnap 风格代码截图工具
+- **`profile-card`** ([`xcpc-plugin-profile-card`](https://github.com/lihaoze123/xcpc-plugin-profile-card)) — 段位色选手名片生成工具
+
 ## Official Template Plugins
 
 Pure Typst typesetting template plugins (`capabilities = ["template"]`, zero JS, no trust prompt required):
