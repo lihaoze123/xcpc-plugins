@@ -43,11 +43,11 @@ has_ui = true
 [[plugin]]
 id = "luogu"
 name = "洛谷 (Luogu)"
-version = "1.0.1"
-description = "同步洛谷过题进度、提交记录、近期比赛与题面导入（支持无 Cookie 优雅降级与原生 8 档难度）"
+version = "1.1.0"
+description = "同步洛谷公开过题列表、Elo Rating、近期比赛与单题导入（无需登录，遵循洛谷协议，支持原生 8 档难度）"
 repo = "https://github.com/lihaoze123/xcpc-plugin-luogu"
-download_url = "https://github.com/lihaoze123/xcpc-plugin-luogu/releases/download/v1.0.1/luogu-1.0.1.zip"
-sha256 = "dbef419de06a3b8aa93f68f27c7ff339f80e88c8733093dd6cea43ed2be17a23"
+download_url = "https://github.com/lihaoze123/xcpc-plugin-luogu/releases/download/v1.1.0/luogu-1.1.0.zip"
+sha256 = "d18af15051d95d7e97eccbc50626e90698a1a3cfeb215e1ac85e954726e19354"
 capabilities = ["oj_source"]
 has_ui = false
 
