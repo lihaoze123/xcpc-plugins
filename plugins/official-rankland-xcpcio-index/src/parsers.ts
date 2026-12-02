@@ -9,7 +9,7 @@ import type {
 } from "@xcpc-workstation/plugin-sdk/host";
 
 export const XCPCIO_BASE_URL = "https://board.xcpcio.com";
-export const XCPCIO_DATA_BASE_URL = "https://board.xcpcio.com/data";
+export const XCPCIO_DATA_BASE_URL = "https://board-data.xcpcio.com/data";
 export const RANKLAND_ORIGIN = "https://rl.algoux.org";
 export const RANKLAND_CDN_BASE = "https://cdn.algoux.cn";
 

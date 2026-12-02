@@ -129,16 +129,16 @@ test("XCPCIO fetchBoardIndex & fetchBoardContest parse synthetic offline fixture
   ];
 
   const { exports: plugin } = loadBuiltPlugin((req) => {
-    if (req.url === "https://board.xcpcio.com/data/index/contest_list.json") {
+    if (req.url === "https://board-data.xcpcio.com/data/index/contest_list.json") {
       return { status: 200, headers: {}, body: JSON.stringify(xcpcioIndexFixture) };
     }
-    if (req.url === "https://board.xcpcio.com/data/icpc/49th/example-city/config.json") {
+    if (req.url === "https://board-data.xcpcio.com/data/icpc/49th/example-city/config.json") {
       return { status: 200, headers: {}, body: JSON.stringify(xcpcioConfigFixture) };
     }
-    if (req.url === "https://board.xcpcio.com/data/icpc/49th/example-city/team.json") {
+    if (req.url === "https://board-data.xcpcio.com/data/icpc/49th/example-city/team.json") {
       return { status: 200, headers: {}, body: JSON.stringify(xcpcioTeamsFixture) };
     }
-    if (req.url === "https://board.xcpcio.com/data/icpc/49th/example-city/run.json") {
+    if (req.url === "https://board-data.xcpcio.com/data/icpc/49th/example-city/run.json") {
       return { status: 200, headers: {}, body: JSON.stringify(xcpcioRunsFixture) };
     }
     throw new Error(`Unexpected URL: ${req.url}`);
@@ -152,7 +152,7 @@ test("XCPCIO fetchBoardIndex & fetchBoardContest parse synthetic offline fixture
   assert.equal(index.contests[0].category, "icpc");
   assert.equal(
     index.contests[0].data_url,
-    "https://board.xcpcio.com/data/icpc/49th/example-city",
+    "https://board-data.xcpcio.com/data/icpc/49th/example-city",
   );
 
   const contest = plugin.fetchBoardContest({
