@@ -65,11 +65,11 @@ has_ui = false
 [[plugin]]
 id = "qoj"
 name = "QOJ"
-version = "1.0.0"
+version = "1.0.1"
 description = "同步 QOJ 提交记录、近期比赛与题面元数据（支持原生 0–10 难度档位与无 Cookie 优雅降级）"
 repo = "https://github.com/lihaoze123/xcpc-plugin-qoj"
-download_url = "https://github.com/lihaoze123/xcpc-plugin-qoj/releases/download/v1.0.0/qoj-1.0.0.zip"
-sha256 = "b71ac96b73bd7911fa06ff4b141289858887440deb338c97c9f87485b61b683b"
+download_url = "https://github.com/lihaoze123/xcpc-plugin-qoj/releases/download/v1.0.1/qoj-1.0.1.zip"
+sha256 = "b865ad676142dbdda1156acfd827434302f59e8d0c5c89f0896224972b9681c2"
 capabilities = ["oj_source"]
 has_ui = false
 
