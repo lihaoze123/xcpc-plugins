@@ -304,3 +304,29 @@ test("Rejects path traversal in contestId", () => {
     /Invalid contest id/,
   );
 });
+
+test("XCPCIO localized contest_name ({ fallback_lang, texts }) resolves to text, not [object Object]", () => {
+  const localized = { fallback_lang: "zh-CN", texts: { "zh-CN": "第 51 届 ICPC 沈阳站", en: "The 51st ICPC Shenyang" } };
+  const indexFixture = {
+    icpc: {
+      "51st": {
+        shenyang: {
+          board_link: "/icpc/51st/shenyang",
+          config: { contest_name: localized, start_time: 1794704400, end_time: 1794722400 },
+        },
+      },
+    },
+  };
+  const configFixture = { contest_name: localized, start_time: 1794704400, end_time: 1794722400, problem_id: ["A"] };
+  const { exports: plugin } = loadBuiltPlugin((req) => {
+    if (req.url.endsWith("/index/contest_list.json")) return { status: 200, headers: {}, body: JSON.stringify(indexFixture) };
+    if (req.url.endsWith("/config.json")) return { status: 200, headers: {}, body: JSON.stringify(configFixture) };
+    if (req.url.endsWith("/team.json")) return { status: 200, headers: {}, body: "{}" };
+    if (req.url.endsWith("/run.json")) return { status: 200, headers: {}, body: "[]" };
+    throw new Error(`Unexpected URL: ${req.url}`);
+  });
+  const index = plugin.fetchBoardIndex({ boardSourceId: "xcpcio" });
+  assert.equal(index.contests[0].title, "第 51 届 ICPC 沈阳站");
+  const contest = plugin.fetchBoardContest({ boardSourceId: "xcpcio", contestId: "icpc/51st/shenyang" });
+  assert.equal(contest.meta.title, "第 51 届 ICPC 沈阳站");
+});

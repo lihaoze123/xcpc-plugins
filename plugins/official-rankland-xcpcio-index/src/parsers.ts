@@ -70,11 +70,27 @@ export function parseSrkTimeSeconds(raw: unknown): number | undefined {
   return undefined;
 }
 
-/** Extracts display text from an SRK localized string (`string` or `{ fallback, text }`). */
+const TEXT_LANG_ORDER = ["zh-CN", "zh_CN", "zh", "en-US", "en_US", "en"];
+
+/**
+ * Extracts display text from a localized string: a plain `string`, SRK `{ fallback, text }`, or
+ * XCPCIO 2025+ `{ fallback_lang, texts }`.
+ */
 export function resolveSrkText(raw: unknown): string {
   if (typeof raw === "string") return raw.trim();
   if (raw && typeof raw === "object") {
     const obj = raw as Record<string, unknown>;
+    if (obj.texts && typeof obj.texts === "object") {
+      const map = obj.texts as Record<string, unknown>;
+      const keys = typeof obj.fallback_lang === "string" ? [obj.fallback_lang, ...TEXT_LANG_ORDER] : TEXT_LANG_ORDER;
+      for (const key of keys) {
+        const val = map[key];
+        if (typeof val === "string" && val.trim()) return val.trim();
+      }
+      for (const val of Object.values(map)) {
+        if (typeof val === "string" && val.trim()) return val.trim();
+      }
+    }
     if (obj.text && typeof obj.text === "object") {
       const map = obj.text as Record<string, unknown>;
       for (const key of ["zh-CN", "zh", "en", "en-US"]) {
@@ -167,7 +183,7 @@ export function parseXcpcioContestList(
       node.config && typeof node.config === "object"
         ? (node.config as Record<string, unknown>)
         : node;
-    const title = String(cfg.contest_name ?? cfg.title ?? cfg.name ?? "").trim();
+    const title = resolveSrkText(cfg.contest_name ?? cfg.title ?? cfg.name);
     if (!title) return;
 
     const linkRaw =
@@ -288,7 +304,7 @@ export function parseXcpcioContestData(
     configRaw && typeof configRaw === "object"
       ? (configRaw as Record<string, unknown>)
       : {};
-  const title = String(cfg.contest_name ?? cfg.title ?? id).trim() || id;
+  const title = resolveSrkText(cfg.contest_name ?? cfg.title) || id;
   const startTime = normalizeUnixSeconds(cfg.start_time);
   const endTime = normalizeUnixSeconds(cfg.end_time);
   const durationSeconds =
