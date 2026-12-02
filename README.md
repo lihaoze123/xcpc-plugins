@@ -11,6 +11,12 @@ All official tool plugins are built with `@xcpc-workstation/plugin-sdk` + Vite +
 - **`complexity-mem`** — 复杂度与内存估算（无头表单工具，时间复杂度运算量安全边界与多维数组精确 MiB 估算）
 - **`string-lab`** — 字符串算法调试器（无头表单工具，KMP 前缀函数、Z 函数、Manacher 回文半径、后缀数组 SA / LCP）
 
+## Official Info & Board Plugins
+
+Official `info_source` plugins (`capabilities = ["info_source"]`) built in this repository:
+
+- **`official-rankland-xcpcio-index`** — RankLand（`.srk.json`）与 XCPCIO 开放榜单目录索引插件（`[[board_sources]]`，仅按需在线拉取 `cdn.algoux.cn` / `rl.algoux.org` / `board.xcpcio.com`，不内置任何 AGPL-3.0 榜单数据文件）
+
 ## Indexed Standalone Plugins (`registry.toml`)
 
 Third-party / standalone-repository plugins are maintained and released in their own repositories and indexed here via [`registry.toml`](./registry.toml) (locked by Release URL + SHA-256, verified by CI):
