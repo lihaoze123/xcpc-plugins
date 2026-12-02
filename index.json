@@ -209,6 +209,95 @@
         ],
         "workspace_read": false
       }
+    },
+    {
+      "id": "xcpc-link",
+      "name": "XCPC.link",
+      "version": "1.1.0",
+      "description": "接入 xcpc.link（coolarec/xcpc.link）赛季赛程表、角色分层资源导航与竞赛动态",
+      "download_url": "https://github.com/lihaoze123/xcpc-plugin-xcpc-link/releases/download/v1.1.0/xcpc-link-1.1.0.zip",
+      "sha256": "036045659a0186efc6eef719ab1a5459ae0f23b017ddcb31717acb702ec55cec",
+      "capabilities": [
+        "info_source"
+      ],
+      "has_ui": false,
+      "official": false,
+      "permissions": {
+        "plugin_id": "xcpc-link",
+        "domains": [
+          "cdn.jsdelivr.net",
+          "raw.githubusercontent.com"
+        ],
+        "credentials": [],
+        "workspace_read": false
+      }
+    },
+    {
+      "id": "acmer-info",
+      "name": "ACMer.info",
+      "version": "1.1.0",
+      "description": "接入 ACMer.info（acmerindex/acmer-info）近期赛程、赛站群组表、常用入口与赛事资讯",
+      "download_url": "https://github.com/lihaoze123/xcpc-plugin-acmer-info/releases/download/v1.1.0/acmer-info-1.1.0.zip",
+      "sha256": "f4697d6618b5f13962ad1351fe07da9d2c1e7a0a17f7d00a2b0f52355845a7ec",
+      "capabilities": [
+        "info_source"
+      ],
+      "has_ui": false,
+      "official": false,
+      "permissions": {
+        "plugin_id": "acmer-info",
+        "domains": [
+          "cdn.jsdelivr.net",
+          "raw.githubusercontent.com"
+        ],
+        "credentials": [],
+        "workspace_read": false
+      }
+    },
+    {
+      "id": "official-notices",
+      "name": "ICPC / CCPC 官方赛务公告",
+      "version": "1.1.0",
+      "description": "直连 ICPC 亚洲东区官网（icpc.pku.edu.cn）与 CCPC 官网（ccpc.io）官方通知公告（过滤规则由工作站「管理源」统一管理）",
+      "download_url": "https://github.com/lihaoze123/xcpc-plugin-official-notices/releases/download/v1.1.0/official-notices-1.1.0.zip",
+      "sha256": "832906d4f6e300d42915610535cc8062d277bbd8aac451d2a0dfdc42dd343809",
+      "capabilities": [
+        "info_source"
+      ],
+      "has_ui": false,
+      "official": false,
+      "permissions": {
+        "plugin_id": "official-notices",
+        "domains": [
+          "icpc.pku.edu.cn",
+          "ccpc.io"
+        ],
+        "credentials": [],
+        "workspace_read": false
+      }
+    },
+    {
+      "id": "junjie-updates",
+      "name": "俊杰老师更新辣",
+      "version": "1.0.0",
+      "description": "追踪 B 站 UP 主「俊杰Charles」（UID 4059269）的新视频与空间动态；免登录可拉取最新合集/直播回放投稿，配置可选 SESSDATA 可解锁全量图文与文字动态",
+      "download_url": "https://github.com/lihaoze123/xcpc-plugin-junjie-updates/releases/download/v1.0.0/junjie-updates-1.0.0.zip",
+      "sha256": "6d584f9c250f1e6a7f7810afe642f4e445660fd9c94c06f3ca6a896ca4f4fddb",
+      "capabilities": [
+        "info_source"
+      ],
+      "has_ui": false,
+      "official": false,
+      "permissions": {
+        "plugin_id": "junjie-updates",
+        "domains": [
+          "api.bilibili.com"
+        ],
+        "credentials": [
+          "sessdata"
+        ],
+        "workspace_read": false
+      }
     }
   ]
 }
