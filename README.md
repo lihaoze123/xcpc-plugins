@@ -15,7 +15,7 @@ All official tool plugins are built with `@xcpc-workstation/plugin-sdk` + Vite +
 
 Third-party / standalone-repository plugins are maintained and released in their own repositories and indexed here via [`registry.toml`](./registry.toml) (locked by Release URL + SHA-256, verified by CI):
 
-- **`luogu`** ([`xcpc-plugin-luogu`](https://github.com/lihaoze123/xcpc-plugin-luogu)) — 洛谷（Luogu）OJ 数据源（过题进度、提交记录、Elo Rating、近期比赛与题面导入，支持网页登录、无 Cookie 优雅降级与原生 7 档难度）
+- **`luogu`** ([`xcpc-plugin-luogu`](https://github.com/lihaoze123/xcpc-plugin-luogu)) — 洛谷（Luogu）OJ 数据源（公开过题列表、Elo Rating、近期比赛与单题导入，无需登录，遵循洛谷协议，支持原生 8 档难度）
 - **`nowcoder`** ([`xcpc-plugin-nowcoder`](https://github.com/lihaoze123/xcpc-plugin-nowcoder)) — 牛客竞赛（NowCoder）OJ 数据源（提交记录、ACM Rating、公开比赛与题面导入，支持网页登录与 6 档 Rating 色标）
 - **`qoj`** ([`xcpc-plugin-qoj`](https://github.com/lihaoze123/xcpc-plugin-qoj)) — QOJ（`qoj.ac`）OJ 数据源（提交记录、近期比赛与题面元数据，支持网页登录、无 Cookie 优雅降级与原生 0–10 难度档位）
 - **`codesnap`** ([`xcpc-plugin-codesnap`](https://github.com/lihaoze123/xcpc-plugin-codesnap)) — CodeSnap 风格代码截图工具
@@ -29,7 +29,7 @@ Pure Typst typesetting template plugins (`capabilities = ["template"]`, zero JS,
 
 ## Declarative Training Packs
 
-XCPC Workstation `v0.8.0+` (`@xcpc-workstation/plugin-sdk` `v0.3.1+`) also supports pure declarative training pack plugins (`capabilities = ["training_pack"]`, zero JS, no trust prompt required) for custom algorithm skill tree presets/overlays and achievement packs (`xcpc plugin init <dir> --kind training-pack`).
+XCPC Workstation `v0.8.0+` (`@xcpc-workstation/plugin-sdk` `v0.4.0+`) also supports pure declarative training pack plugins (`capabilities = ["training_pack"]`, zero JS, no trust prompt required) for custom algorithm skill tree presets/overlays, problem sheets, and achievement packs (`xcpc plugin init <dir> --kind training-pack`).
 
 ## Local Build & Packaging
 
