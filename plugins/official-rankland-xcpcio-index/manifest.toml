@@ -8,7 +8,7 @@ entry = "index.js"
 capabilities = ["info_source"]
 
 [permissions]
-domains = ["cdn.algoux.cn", "rl.algoux.org", "board-data.xcpcio.com", "board.xcpcio.com", "xcpcio.com"]
+domains = ["cdn.algoux.cn", "rl.algoux.org", "rl.algoux.cn", "board-data.xcpcio.com", "board.xcpcio.com", "xcpcio.com"]
 workspace_read = false
 
 [[board_sources]]
