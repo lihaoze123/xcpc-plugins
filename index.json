@@ -80,30 +80,29 @@
       }
     },
     {
-      "id": "official-rankland-xcpcio-index",
-      "name": "RankLand / XCPCIO 开放榜单索引",
-      "version": "1.0.0",
-      "description": "按需在线发现并拉取 RankLand（.srk.json）与 XCPCIO 开放赛站榜单目录及数据",
-      "download_url": "https://github.com/lihaoze123/xcpc-plugins/releases/download/official-latest/official-rankland-xcpcio-index-1.0.0.zip",
-      "sha256": "2e69f614306d1d91d5ec04dd4f9f6a1ca575539106df98e0123c11ca1bf8d040",
+      "id": "rankland-index",
+      "name": "RankLand 开放榜单索引",
+      "version": "1.1.0",
+      "description": "按需拉取 RankLand 开源榜单合集（algoux/srk-collection），按类型与赛季分层",
+      "download_url": "https://github.com/lihaoze123/xcpc-plugins/releases/download/official-latest/rankland-index-1.1.0.zip",
+      "sha256": "c4ebceb6cf801ff21b784a59c561eb4c9f9dadfbc93e42e0612f6ed907dde87b",
       "capabilities": [
         "info_source"
       ],
       "has_ui": false,
       "official": true,
       "permissions": {
-        "plugin_id": "official-rankland-xcpcio-index",
+        "plugin_id": "rankland-index",
         "domains": [
-          "cdn.algoux.cn",
-          "rl.algoux.org",
-          "rl.algoux.cn",
-          "board-data.xcpcio.com",
-          "board.xcpcio.com",
-          "xcpcio.com"
+          "cdn.jsdelivr.net",
+          "raw.githubusercontent.com"
         ],
         "credentials": [],
         "workspace_read": false
-      }
+      },
+      "provides": [
+        "board"
+      ]
     },
     {
       "id": "string-lab",
@@ -256,7 +255,11 @@
         ],
         "credentials": [],
         "workspace_read": false
-      }
+      },
+      "provides": [
+        "nav",
+        "feed"
+      ]
     },
     {
       "id": "acmer-info",
@@ -278,7 +281,11 @@
         ],
         "credentials": [],
         "workspace_read": false
-      }
+      },
+      "provides": [
+        "nav",
+        "feed"
+      ]
     },
     {
       "id": "official-notices",
@@ -300,7 +307,10 @@
         ],
         "credentials": [],
         "workspace_read": false
-      }
+      },
+      "provides": [
+        "feed"
+      ]
     },
     {
       "id": "junjie-updates",
@@ -323,7 +333,10 @@
           "sessdata"
         ],
         "workspace_read": false
-      }
+      },
+      "provides": [
+        "feed"
+      ]
     },
     {
       "id": "oi-wiki",

@@ -207,6 +207,20 @@ export function parseRegistryToml(raw) {
   return entries;
 }
 
+const INFO_PROVIDES = new Set(["nav", "feed", "board"]);
+
+/**
+ * Info segments (`nav` / `feed` / `board`) an `info_source` plugin fills, as derived by
+ * `xcpc plugin check --json` from the manifest. Returned as an object to spread into an index
+ * entry, so entries that fill none (and reports from an older `xcpc`) carry no `provides` key.
+ */
+export function providesField(checkReport) {
+  const provides = Array.isArray(checkReport?.provides)
+    ? checkReport.provides.filter((p) => INFO_PROVIDES.has(p))
+    : [];
+  return provides.length > 0 ? { provides } : {};
+}
+
 export function validateHttpsUrl(urlStr, label = "download_url") {
   let parsed;
   try {
@@ -327,6 +341,7 @@ export async function processRegistryEntry(entry, { xcpcBin, fetchImpl = fetch }
         credentials: meta.credentials,
         workspace_read: meta.workspace_read,
       },
+      ...providesField(checkReport),
     };
   } finally {
     fs.rmSync(tmpDir, { recursive: true, force: true });
@@ -450,6 +465,7 @@ async function main() {
         credentials: meta.credentials,
         workspace_read: meta.workspace_read,
       },
+      ...providesField(checkReport),
     });
   }
 

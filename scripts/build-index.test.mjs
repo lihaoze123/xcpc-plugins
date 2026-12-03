@@ -9,6 +9,7 @@ import {
   parseRegistryToml,
   parseSimpleToml,
   processRegistryEntry,
+  providesField,
   validateHttpsUrl,
 } from "./build-index.mjs";
 
@@ -158,4 +159,12 @@ test("processRegistryEntry checks pure-Web ui.html plugin zip", async (t) => {
   assert.equal(merged.has_ui, true);
   assert.equal(merged.official, false);
   assert.equal(merged.sha256, sha);
+});
+
+test("providesField copies the info segments from the check report", () => {
+  assert.deepEqual(providesField({ ok: true, provides: ["nav", "board"] }), { provides: ["nav", "board"] });
+  assert.deepEqual(providesField({ ok: true, provides: ["feed", "bogus"] }), { provides: ["feed"] });
+  assert.deepEqual(providesField({ ok: true, provides: [] }), {});
+  // Reports from an `xcpc` without `provides` leave the entry unchanged.
+  assert.deepEqual(providesField({ ok: true }), {});
 });
