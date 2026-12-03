@@ -30,6 +30,9 @@ Third-party / standalone-repository plugins are maintained and released in their
 - **`acmer-info`** ([`xcpc-plugin-acmer-info`](https://github.com/lihaoze123/xcpc-plugin-acmer-info)) — ACMer.info 近期赛程、赛站群组表、常用入口与赛事资讯（`info_source`）
 - **`official-notices`** ([`xcpc-plugin-official-notices`](https://github.com/lihaoze123/xcpc-plugin-official-notices)) — ICPC 亚洲东区与 CCPC 官方赛务公告（`info_source`）
 - **`junjie-updates`** ([`xcpc-plugin-junjie-updates`](https://github.com/lihaoze123/xcpc-plugin-junjie-updates)) — 俊杰老师更新辣：B 站账号更新追踪（`info_source`）
+- **`oi-wiki`** ([`xcpc-plugin-oi-wiki`](https://github.com/lihaoze123/xcpc-plugin-oi-wiki)) — OI Wiki 中文算法竞赛离线百科（`knowledge_pack`，CC BY-SA 4.0 + SATA）
+- **`cp-algorithms`** ([`xcpc-plugin-cp-algorithms`](https://github.com/lihaoze123/xcpc-plugin-cp-algorithms)) — CP-Algorithms (e-maxx) 英文算法竞赛离线百科（`knowledge_pack`，CC BY-SA 4.0）
+- **`xcpc-beginner-guide`** ([`xcpc-plugin-xcpc-beginner-guide`](https://github.com/lihaoze123/xcpc-plugin-xcpc-beginner-guide)) — 【打破信息差】XCPC 萌新入门指南离线手册（`knowledge_pack`）
 
 ## Official Template Plugins
 
@@ -37,9 +40,10 @@ Pure Typst typesetting template plugins (`capabilities = ["template"]`, zero JS,
 
 - **`editorial-slides`** — Beamer Warsaw 风格题解演示文稿模板（`plugin:editorial-slides/warsaw`，基于 Touying 0.8 + `pinit` + `mannot` + `CeTZ`，支持分步动画、讲义模式与公式/代码锚点标注）
 
-## Declarative Training Packs
+## Declarative Training Packs & Info / Knowledge Plugins
 
-XCPC Workstation `v0.8.0+` (`@xcpc-workstation/plugin-sdk` `v0.4.0+`) also supports pure declarative training pack plugins (`capabilities = ["training_pack"]`, zero JS, no trust prompt required) for custom algorithm skill tree presets/overlays, problem sheets, and achievement packs (`xcpc plugin init <dir> --kind training-pack`).
+- XCPC Workstation `v0.8.0+` (`@xcpc-workstation/plugin-sdk` `v0.4.0+`) supports pure declarative training pack plugins (`capabilities = ["training_pack"]`, zero JS, no trust prompt required) for custom algorithm skill tree presets/overlays, problem sheets, and achievement packs (`xcpc plugin init <dir> --kind training-pack`).
+- XCPC Workstation `v0.9.0+` (`@xcpc-workstation/plugin-sdk` `v0.5.0+`) adds `info_source` plugins (navigation, feeds, and standings with `group` / `short_title`; `index.json` carries host-derived `provides`: `nav` / `feed` / `board`) and declarative `knowledge_pack` plugins (offline algorithm wikis, zero JS, no trust prompt required).
 
 ## Local Build & Packaging
 
