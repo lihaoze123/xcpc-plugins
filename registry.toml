@@ -116,3 +116,36 @@ download_url = "https://github.com/lihaoze123/xcpc-plugin-junjie-updates/release
 sha256 = "6d584f9c250f1e6a7f7810afe642f4e445660fd9c94c06f3ca6a896ca4f4fddb"
 capabilities = ["info_source"]
 has_ui = false
+
+[[plugin]]
+id = "oi-wiki"
+name = "OI Wiki"
+version = "2026.12.3"
+description = "OI Wiki 中文算法竞赛离线百科（CC BY-SA 4.0 + SATA，纯声明式知识包，支持全文搜索与技能树联动）"
+repo = "https://github.com/lihaoze123/xcpc-plugin-oi-wiki"
+download_url = "https://github.com/lihaoze123/xcpc-plugin-oi-wiki/releases/download/v2026.12.3/oi-wiki-2026.12.3.zip"
+sha256 = "3293ba6cdc7bd87fbf53faff98bf42adb8f6d248c5c1f17bbe771a19b6c1e334"
+capabilities = ["knowledge_pack"]
+has_ui = false
+
+[[plugin]]
+id = "cp-algorithms"
+name = "CP-Algorithms"
+version = "2026.12.3"
+description = "CP-Algorithms (e-maxx) 英文算法竞赛离线百科（CC BY-SA 4.0，纯声明式知识包，支持全文搜索与技能树联动）"
+repo = "https://github.com/lihaoze123/xcpc-plugin-cp-algorithms"
+download_url = "https://github.com/lihaoze123/xcpc-plugin-cp-algorithms/releases/download/v2026.12.3/cp-algorithms-2026.12.3.zip"
+sha256 = "d32baf6ac145d2321dfc471120ac818c2cfaacc2bb4f616cfac45422ed22849f"
+capabilities = ["knowledge_pack"]
+has_ui = false
+
+[[plugin]]
+id = "xcpc-beginner-guide"
+name = "XCPC 萌新入门指南"
+version = "2026.12.3"
+description = "【打破信息差】萌新认识与入门算法竞赛离线手册（按章拆分导航，原作者 Resot，非商业性转载）"
+repo = "https://github.com/lihaoze123/xcpc-plugin-xcpc-beginner-guide"
+download_url = "https://github.com/lihaoze123/xcpc-plugin-xcpc-beginner-guide/releases/download/v2026.12.3/xcpc-beginner-guide-2026.12.3.zip"
+sha256 = "702583f555691a4f20bc6a15bff85f5ce8bf453010df45dc5d91e32278db3dba"
+capabilities = ["knowledge_pack"]
+has_ui = false
