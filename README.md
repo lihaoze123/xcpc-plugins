@@ -15,7 +15,7 @@ All official tool plugins are built with `@xcpc-workstation/plugin-sdk` + Vite +
 
 Official `info_source` plugins (`capabilities = ["info_source"]`) built in this repository:
 
-- **`official-rankland-xcpcio-index`** — RankLand（`.srk.json`）与 XCPCIO 开放榜单目录索引插件（`[[board_sources]]`，仅按需在线拉取 `cdn.algoux.cn` / `rl.algoux.org` / `rl.algoux.cn` / `board-data.xcpcio.com` / `board.xcpcio.com`，不内置任何 AGPL-3.0 榜单数据文件）
+- **`rankland-index`** — RankLand 开源榜单合集（`algoux/srk-collection`，`.srk.json`）目录索引插件（`[[board_sources]]`，按源的树给出 `group` / `short_title` 分层；仅按需在线拉取 `cdn.jsdelivr.net`，`raw.githubusercontent.com` 兜底，不内置任何 AGPL-3.0 榜单数据文件）。XCPCIO 榜单不再由本插件提供，仍可在「管理源」中直接添加 XCPCIO 兼容地址或本地导入
 
 ## Indexed Standalone Plugins (`registry.toml`)
 

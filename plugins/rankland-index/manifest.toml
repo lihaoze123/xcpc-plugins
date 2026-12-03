@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../node_modules/@xcpc-workstation/plugin-sdk/manifest.schema.json
+id = "rankland-index"
+name = "RankLand 开放榜单索引"
+version = "1.1.0"
+description = "按需拉取 RankLand 开源榜单合集（algoux/srk-collection），按类型与赛季分层"
+author = "XCPC Workstation"
+entry = "index.js"
+capabilities = ["info_source"]
+
+[permissions]
+domains = ["cdn.jsdelivr.net", "raw.githubusercontent.com"]
+workspace_read = false
+
+[[board_sources]]
+id = "rankland"
+name = { zh = "RankLand 榜单合集", en = "RankLand Collection" }
