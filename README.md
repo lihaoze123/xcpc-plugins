@@ -44,6 +44,7 @@ Pure Typst typesetting template plugins (`capabilities = ["template"]`, zero JS,
 
 - XCPC Workstation `v0.8.0+` (`@xcpc-workstation/plugin-sdk` `v0.4.0+`) supports pure declarative training pack plugins (`capabilities = ["training_pack"]`, zero JS, no trust prompt required) for custom algorithm skill tree presets/overlays, problem sheets, and achievement packs (`xcpc plugin init <dir> --kind training-pack`).
 - XCPC Workstation `v0.9.0+` (`@xcpc-workstation/plugin-sdk` `v0.5.0+`) adds `info_source` plugins (navigation, feeds, and standings with `group` / `short_title`; `index.json` carries host-derived `provides`: `nav` / `feed` / `board`) and declarative `knowledge_pack` plugins (offline algorithm wikis, zero JS, no trust prompt required).
+- XCPC Workstation `v0.12.0` keeps SDK `v0.5.0`. Personal workspaces can list extensions in `.xcpc/profile.toml` and prompt users to install missing plugins on another machine. The [SDK archive](https://github.com/lihaoze123/xcpc-plugins/releases/download/official-latest/xcpc-plugin-sdk.tgz) includes the TypeScript declarations and manifest schema.
 
 ## Local Build & Packaging
 
