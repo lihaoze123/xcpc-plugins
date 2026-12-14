@@ -41,6 +41,17 @@ capabilities = ["tool", "commands"]
 has_ui = true
 
 [[plugin]]
+id = "cpret-search"
+name = "CPRet 原题检索"
+version = "0.1.0"
+description = "基于 CPRet 的编程竞赛题面语义查重与原题对比工作台，支持工作区题目联动与无头 CLI 检索"
+repo = "https://github.com/lihaoze123/xcpc-plugin-cpret-search"
+download_url = "https://github.com/lihaoze123/xcpc-plugin-cpret-search/releases/download/v0.1.0/cpret-search-0.1.0.zip"
+sha256 = "8e051caea43a90496ec8ccc465497eaf981c3b54faf024a273da604385bf66b0"
+capabilities = ["tool", "commands"]
+has_ui = true
+
+[[plugin]]
 id = "luogu"
 name = "洛谷 (Luogu)"
 version = "1.1.0"

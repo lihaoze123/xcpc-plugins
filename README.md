@@ -26,6 +26,7 @@ Third-party / standalone-repository plugins are maintained and released in their
 - **`qoj`** ([`xcpc-plugin-qoj`](https://github.com/lihaoze123/xcpc-plugin-qoj)) — QOJ（`qoj.ac`）OJ 数据源（提交记录、近期比赛与题面元数据，支持网页登录、无 Cookie 优雅降级与原生 0–10 难度档位）
 - **`codesnap`** ([`xcpc-plugin-codesnap`](https://github.com/lihaoze123/xcpc-plugin-codesnap)) — CodeSnap 风格代码截图工具
 - **`profile-card`** ([`xcpc-plugin-profile-card`](https://github.com/lihaoze123/xcpc-plugin-profile-card)) — 段位色选手名片生成工具
+- **`cpret-search`** ([`xcpc-plugin-cpret-search`](https://github.com/lihaoze123/xcpc-plugin-cpret-search)) — CPRet 编程竞赛题面语义查重与原题对比工作台（支持工作区联动与无头 CLI 检索）
 - **`xcpc-link`** ([`xcpc-plugin-xcpc-link`](https://github.com/lihaoze123/xcpc-plugin-xcpc-link)) — XCPC.link 赛季赛程、角色分层资源导航与竞赛动态（`info_source`）
 - **`acmer-info`** ([`xcpc-plugin-acmer-info`](https://github.com/lihaoze123/xcpc-plugin-acmer-info)) — ACMer.info 近期赛程、赛站群组表、常用入口与赛事资讯（`info_source`）
 - **`official-notices`** ([`xcpc-plugin-official-notices`](https://github.com/lihaoze123/xcpc-plugin-official-notices)) — ICPC 亚洲东区与 CCPC 官方赛务公告（`info_source`）
