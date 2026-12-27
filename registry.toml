@@ -160,3 +160,14 @@ download_url = "https://github.com/lihaoze123/xcpc-plugin-xcpc-beginner-guide/re
 sha256 = "702583f555691a4f20bc6a15bff85f5ce8bf453010df45dc5d91e32278db3dba"
 capabilities = ["knowledge_pack"]
 has_ui = false
+
+[[plugin]]
+id = "lemonlime-export"
+name = "LemonLime 比赛导出"
+version = "1.0.0"
+description = "按比赛顺序导出整场 PDF、LemonLime CDF 和测试数据路径清单。"
+repo = "https://github.com/qiuyu07215/xcpc-plugin-lemonlime-export"
+download_url = "https://github.com/qiuyu07215/xcpc-plugin-lemonlime-export/releases/download/v1.0.0/lemonlime-export-1.0.0.zip"
+sha256 = "ecfcb35eab8bc97a2d986f730d85001b11cb5c2619ce55e88ec9bce7de80cf34"
+capabilities = ["exporter"]
+has_ui = false
